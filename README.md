@@ -9,3 +9,9 @@ The following documentation has been added to provide in-depth guidance on how t
 - [The Maven pom.xml Properties](docs/03-pom-xml-properties.md): What each of the general properties of the `pom.xml` represent, and why they are properties.
 - [The JavaFX Maven Plugin](docs/04-javafx-maven-plugin.md): Explanation of the plugin used for creating the custom Java runtime image of the application.
 - [The jpackage Maven Plugin](docs/05-jpackage-maven-plugin.md): Explanation of the plugin that packages the final image of the application into an OS-specific Distributable.
+
+## Acknowledgements
+Thank you to the following Developers for contributing to the project: 
+
+- **([TheChroniclerDelta](https://github.com/TheChroniclerDelta))**: For giving their time to help test the 
+Windows-Specific build process and providing the details required for the documentation.
