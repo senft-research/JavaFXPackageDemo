@@ -4,7 +4,8 @@ it undoubtably has flaws. This is due to a combination unconsidered edge-cases t
 developers and the fact JavaFX support is generally not a high priority.
 
 One of the things not considered is warning / information on OS-specific prerequisites for 
-packaging your application. 
+packaging your application. Most OS-specific considerations / prerequisites are specific to creating the installer
+with `jpackage`. To skip this step, run the build with `-Djpackage.skip` (e.g. `mvn verify -Djpackage.skip`).
 
 ## Linux
 Linux is probably both the most "straight forward" and "temperamental" of the operating systems to

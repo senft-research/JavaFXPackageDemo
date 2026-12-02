@@ -59,6 +59,9 @@
         <app.name>JavaFXPackageDemo</app.name>
         <app.version>1.0.0</app.version>
         <app.mainClass>io.senftresearch.javafxpackagedemo/io.senftresearch.javafxpackagedemo.HelloApplication</app.mainClass>
+
+        <jlink.skip>false</jlink.skip>
+        <jpackage.skip>${jlink.skip}</jpackage.skip>
     </properties>
 
     <dependencies>
@@ -111,6 +114,7 @@
                             <noManPages>true</noManPages>
                             <stripDebug>true</stripDebug>
                             <noHeaderFiles>true</noHeaderFiles>
+                            <skip>${jlink.skip}</skip>
                         </configuration>
                     </execution>
                 </executions>
@@ -135,6 +139,7 @@
                         <runtimeImage>
                             ${project.build.directory}/jlink-runtime
                         </runtimeImage>
+                        <skip>${jpackage.skip}</skip>
                         <winMenu>true</winMenu>
                     </configuration>
                     </execution>

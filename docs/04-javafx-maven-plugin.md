@@ -42,6 +42,9 @@ to say a developer build).
 functionality (via something such as Java Native Interface) these header files are not typically needed, hence can be removed
 to reduce image size. 
 
+## Skipping the jlink execution
 
-
-
+Like many other Maven plugins, the ` javafx-maven-plugin` provides a `<skip>` option that allows skipping that goal.
+By default, it can be skipped by passing `-Djavafx.skip` but it can also be set explicitly in a `<configuration>` block.
+This project sets it to `${jlink.skip}` for the execution of `jlink` so that one can run `mvn verify -Djlink.skip`
+(or `mvn verify -Djlink.skip=true`) to package the application without generating a runtime image.
